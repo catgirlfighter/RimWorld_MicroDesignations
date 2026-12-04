@@ -1,5 +1,8 @@
-﻿1.2.0
-- 1.6;
+﻿1.3.0.0
+- 1.7
+
+1.2.0
+- 1.6
 
 1.1.2
 - added a possibility to add recipe ignores through xml, to not make designations for them;
